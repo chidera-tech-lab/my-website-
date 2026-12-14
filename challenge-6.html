@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Final combined HTML document by Igwe Chidera Stanley - semantic navigation, structured content, labelled form, accessible image, and native button.">
+<title>Home - Igwe Chidera Stanley</title>
+</head>
+<body>
+<header>
+<h1>Igwe Chidera Stanley</h1>
+<p>Aspiring Web Developer from Imo State, Nigeria</p>
+<nav aria-label="Main navigation">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</header>
+<main>
+<h2>Frontend Development</h2>
+<p>Frontend development involves building the part of an application users interact with.</p>
+<h2>Things frontend developers learn:</h2>
+<ul>
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+</ul>
+<figure>
+<img src="m.jpg.jpeg" alt="Photo of Igwe Chidera Stanley smiling, wearing a white shirt" width="500" height="600">
+<figcaption>Igwe Chidera Stanley — welcome to my website.</figcaption>
+</figure>
+<h2>Contact Me</h2>
+<form action="#" method="post">
+<fieldset>
+<legend>Your details and message</legend>
+<div>
+<label for="name">Name</label>
+<input id="name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="60" placeholder="e.g. Adaeze Eze">
+</div>
+<div>
+<label for="email">Email</label>
+<input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+</div>
+<div>
+<label for="phone">Phone</label>
+<input id="phone" name="phone" type="tel" autocomplete="tel" required pattern="[0-9+ ]{7,15}" placeholder="+234 800 000 0000">
+</div>
+<div>
+<label for="subject">Subject</label>
+<input id="subject" name="subject" type="text" required minlength="3" maxlength="100" placeholder="What is this about?">
+</div>
+<div>
+<label for="message">Message</label>
+<textarea id="message" name="message" rows="6" cols="40" required minlength="10" maxlength="1000" placeholder="Write your message here..."></textarea>
+</div>
+</fieldset>
+<div>
+<button type="submit">Submit</button>
+</div>
+</form>
+</main>
+<footer>
+<p>&copy; 2026 Igwe Chidera Stanley</p>
+</footer>
+</body>
+</html>
